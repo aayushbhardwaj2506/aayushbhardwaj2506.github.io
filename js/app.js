@@ -1,6 +1,6 @@
 // Page logic that does not need three.js: project list, HUD card, reveals,
 // nav state, and choosing between the 3D runway (.fly) and the light mode (.lite).
-import { projects } from './projects.js?v=46';
+import { projects } from './projects.js?v=48';
 
 const root = document.documentElement;
 const pad = (n) => String(n).padStart(2, '0');
@@ -31,9 +31,10 @@ function projectBody(p) {
     .map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`)
     .join('');
   return `
-    <p class="p-kind">${esc(p.year)} · ${esc(p.kind)}</p>
+    <span class="p-year">${esc(p.year)}</span>
+    <p class="p-kind">${esc(p.kind)}</p>
     <h3 class="p-title">${esc(p.title)}</h3>
-    ${p.award ? `<p class="p-award">🏆 ${esc(p.award)}</p>` : ''}
+    ${p.award ? `<p class="p-award"><span aria-hidden="true">✦</span> ${esc(p.award)}</p>` : ''}
     <p class="p-sum">${esc(p.summary)}</p>
     ${p.note ? `<p class="p-note">${esc(p.note)}</p>` : ''}
     <ul class="p-tags">${p.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
@@ -240,7 +241,7 @@ if (wantsLite) {
   goLite();
 } else {
   root.classList.add('fly');
-  import('./runway.js?v=46') // bump ?v= on every change so browsers fetch the new file
+  import('./runway.js?v=48') // bump ?v= on every change so browsers fetch the new file
     .then((m) => m.start({ projects, setActive, setProgress }))
     .catch((err) => {
       console.warn('3D runway unavailable, using the light layout.', err);

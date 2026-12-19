@@ -518,6 +518,42 @@ html.fly .statement-pin { background: radial-gradient(ellipse 80% 90% at 30% 50%
 html.fly .giant, html.fly .block, html.fly .contact, html.fly .foot { background: rgba(5, 5, 5, 0.72); }
 html.fly .giant { background: linear-gradient(180deg, rgba(5, 5, 5, 0.55), rgba(5, 5, 5, 0.72)); }
 
+/* ---------- project board: cleaner type and layout ---------- */
+.hud {
+  width: min(390px, 34vw); padding: 1.35rem 1.45rem 1.4rem; border-radius: 20px;
+  background:
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(168, 139, 255, 0.14), transparent 70%),
+    rgba(9, 8, 15, 0.66);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.hud-count { gap: 0.35rem; }
+.hud-idx {
+  font-family: var(--serif); font-style: italic; font-size: 2.1rem; line-height: 0.9;
+  background: var(--holo); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: holo 9s linear infinite; padding: 0 0.12em; margin: 0 -0.12em;
+}
+.hud-total { font-size: 0.74rem; letter-spacing: 0.06em; }
+.hud-bar { height: 2px; border-radius: 2px; margin: 0.8rem 0 1.05rem; background: rgba(255, 255, 255, 0.08); }
+.hud-bar span { border-radius: 2px; }
+.hud-body, .card-body { position: relative; }
+.p-year { position: absolute; top: -3.55rem; right: 0; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; color: var(--mute); }
+.card-body .p-year { position: static; display: block; margin-bottom: 0.35rem; }
+.p-kind { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.4; }
+.p-title { margin: 0.45rem 0 0.1rem; font-size: 2.15rem; line-height: 0.98; letter-spacing: -0.04em; }
+.p-award {
+  display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.65rem;
+  font-size: 0.76rem; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid rgba(168, 139, 255, 0.55);
+  background: linear-gradient(90deg, rgba(168, 139, 255, 0.18), rgba(106, 215, 255, 0.1));
+}
+.p-award span { color: #ffd27a; }
+.p-sum { margin-top: 0.85rem; font-size: 0.93rem; line-height: 1.6; color: #d2cec6; }
+.p-note { display: flex; align-items: center; gap: 0.45rem; margin-top: 0.6rem; font-size: 0.74rem; }
+.p-note::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #c9b8ff; flex: none; }
+.p-tags { gap: 0.3rem; margin-top: 1rem; }
+.p-tags li { border-radius: 999px; padding: 0.2rem 0.6rem; background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.1); color: #b9b4c9; }
+.p-links { margin-top: 1.15rem; gap: 0.45rem; }
+.p-links a { border-radius: 999px; padding-left: 1rem; padding-right: 1rem; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1000px) {
   .hero-foot { grid-template-columns: 1fr; gap: 1rem; }

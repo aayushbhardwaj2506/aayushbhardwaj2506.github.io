@@ -61,6 +61,7 @@ export const projects = [
       { label: 'Portal', href: 'https://codeygen-portal.vercel.app' },
     ],
     motif: 'grid',
+    shot: 'assets/shots/codeygen.jpg',
   },
   {
     id: 'campus-connect',
@@ -105,6 +106,7 @@ export const projects = [
       { label: 'Code', href: 'https://github.com/aayushbhardwaj2506/campusassist' },
     ],
     motif: 'grid',
+    shot: 'assets/shots/campusassist.jpg',
   },
   {
     id: 'charge-up',
@@ -128,6 +130,7 @@ export const projects = [
     tags: ['Arduino', 'C++', 'Servos', 'Processing'],
     links: [{ label: 'Write-up', href: 'https://github.com/aayushbhardwaj2506/arduino-radar-launcher' }],
     motif: 'radar',
+    shot: 'assets/shots/arduino-radar.jpg',
   },
   {
     id: 'ionic-boat',
@@ -139,5 +142,6 @@ export const projects = [
     tags: ['SolidWorks', 'Engineering drawing'],
     links: [{ label: 'Drawing', href: 'https://github.com/aayushbhardwaj2506/ionic-thrust-boat' }],
     motif: 'hull',
+    shot: 'assets/shots/ionic-boat.jpg',
   },
 ];
