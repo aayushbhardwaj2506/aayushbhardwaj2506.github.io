@@ -1,6 +1,6 @@
 // Page logic that does not need three.js: project list, HUD card, reveals,
 // nav state, and choosing between the 3D runway (.fly) and the light mode (.lite).
-import { projects } from './projects.js?v=49';
+import { projects } from './projects.js?v=50';
 
 const root = document.documentElement;
 const pad = (n) => String(n).padStart(2, '0');
@@ -241,7 +241,7 @@ if (wantsLite) {
   goLite();
 } else {
   root.classList.add('fly');
-  import('./runway.js?v=49') // bump ?v= on every change so browsers fetch the new file
+  import('./runway.js?v=50') // bump ?v= on every change so browsers fetch the new file
     .then((m) => m.start({ projects, setActive, setProgress }))
     .catch((err) => {
       console.warn('3D runway unavailable, using the light layout.', err);
