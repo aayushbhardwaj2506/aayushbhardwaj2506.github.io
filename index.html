@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aayush Bhardwaj · AI & Full-Stack Developer</title>
+  <meta name="description" content="Aayush Bhardwaj, B.Tech CSE student at VIT Chennai. I notice problems and build working fixes, from sensors and signal processing to full-stack apps and AI agents.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:title" content="Aayush Bhardwaj · AI & Full-Stack Developer">
+  <meta property="og:description" content="I notice problems. I build the fix.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=46">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="#top">Aayush <em>Bhardwaj</em></a>
+    <nav aria-label="Sections">
+      <a href="#work"><span>01</span>Work</a>
+      <a href="#skills"><span>02</span>Skills</a>
+      <a href="#leadership"><span>03</span>Leadership</a>
+      <a href="#writing"><span>04</span>Writing</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-glass" aria-hidden="true"></div>
+      <p class="hero-kicker reveal">AI &amp; full-stack developer · B.Tech CSE, VIT Chennai</p>
+      <h1 class="hero-name" aria-label="Aayush Bhardwaj">
+        <span class="line"><span class="serif">Aayush</span></span>
+        <span class="line"><span>Bhardwaj</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-line reveal">I notice problems.<br><em>I build the fix.</em></p>
+        <p class="hero-sub reveal">From sensors and signal processing to full-stack apps and AI agents that can be trusted.</p>
+        <a class="scroll-cue" href="#work" aria-label="Scroll to work">
+          <span>Scroll to take off</span><i aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>AI agents</span><b>✦</b><span class="serif">Defence tech</span><b>✦</b><span>Multi-agent RL</span><b>✦</b><span class="serif">Signal processing</span><b>✦</b><span>Full stack</span><b>✦</b><span class="serif">Embedded</span><b>✦</b>
+        <span>AI agents</span><b>✦</b><span class="serif">Defence tech</span><b>✦</b><span>Multi-agent RL</span><b>✦</b><span class="serif">Signal processing</span><b>✦</b><span>Full stack</span><b>✦</b><span class="serif">Embedded</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- WORK: the runway -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-sticky">
+        <div class="work-head">
+          <span class="sec-num">(01)</span>
+          <h2 id="work-title">Selected <em>work</em></h2>
+          <p class="hint">Scroll to fly down the runway · click a screen to open it</p>
+        </div>
+
+        <aside class="hud" id="hud" aria-live="polite">
+          <div class="hud-count"><span class="hud-idx" id="hud-idx">01</span><span class="hud-total" id="hud-total">/ 10</span></div>
+          <div class="hud-bar"><span id="hud-bar"></span></div>
+          <div class="hud-body" id="hud-body"></div>
+        </aside>
+      </div>
+
+      <ol class="work-list" id="work-list"></ol>
+    </section>
+
+    <!-- STATEMENT: words light up as you scroll -->
+    <section class="statement" id="statement" aria-label="What I do">
+      <div class="statement-pin">
+        <p class="statement-text">I notice <em>problems,</em> then I build the <em>fix.</em> From <em>sensors</em> and signals to full-stack apps and <em>AI agents</em> that people can <em>trust.</em></p>
+      </div>
+    </section>
+
+    <!-- one giant word sliding across -->
+    <div class="giant" aria-hidden="true"><span data-text="toolkit">toolkit</span></div>
+
+    <!-- SKILLS -->
+    <section class="block" id="skills" aria-labelledby="skills-title">
+      <div class="block-head">
+        <span class="sec-num">(02)</span>
+        <h2 id="skills-title" class="big reveal">From <em>sensors</em><br>to agents.</h2>
+      </div>
+      <dl class="skills" id="skills-list">
+        <div class="skill-row reveal"><dt><em>Languages</em></dt><dd><span>Python</span><span>C / C++</span><span>JavaScript</span><span>TypeScript</span><span>Kotlin</span><span>SQL</span><span>HTML / CSS</span></dd></div>
+        <div class="skill-row reveal"><dt><em>AI</em></dt><dd><span>LLM agents</span><span>CrewAI</span><span>Google ADK</span><span>Gemini</span><span>Groq</span><span>Pydantic</span><span>MediaPipe</span><span>PyTorch</span><span>Multi-agent RL</span></dd></div>
+        <div class="skill-row reveal"><dt><em>Signal processing</em></dt><dd><span>FFT</span><span>Filtering</span><span>Audio fault detection</span><span>Predictive maintenance</span></dd></div>
+        <div class="skill-row reveal"><dt><em>Full stack</em></dt><dd><span>React</span><span>Next.js</span><span>Node.js</span><span>FastAPI</span><span>REST APIs</span><span>Firebase</span><span>PostgreSQL</span><span>Neo4j</span></dd></div>
+        <div class="skill-row reveal"><dt><em>Mobile</em></dt><dd><span>Android</span><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span></dd></div>
+        <div class="skill-row reveal"><dt><em>Embedded &amp; hardware</em></dt><dd><span>Arduino</span><span>Sensors</span><span>Servo control</span><span>UART</span><span>Tinkercad</span><span>LTspice</span><span>SolidWorks</span><span>MATLAB</span></dd></div>
+        <div class="skill-row reveal"><dt><em>Tools &amp; testing</em></dt><dd><span>Git</span><span>GitHub Actions</span><span>Docker</span><span>Vercel</span><span>Render</span><span>pytest</span><span>JUnit</span><span>Robolectric</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="block" id="leadership" aria-labelledby="lead-title">
+      <div class="block-head">
+        <span class="sec-num">(03)</span>
+        <h2 id="lead-title" class="big reveal">People <em>first,</em><br>then code.</h2>
+      </div>
+      <ul class="rows">
+        <li class="row reveal"><span class="row-when">Nov 2026 – now</span><span class="row-what">Technical Team Member, <em>ACM-W VIT</em></span><span class="row-note">Hackathons, CTFs and workshops</span></li>
+        <li class="row reveal"><span class="row-when">Jul 2026 – now</span><span class="row-what">Social Media &amp; Marketing Lead, <em>Code-Y-Gen</em></span><span class="row-note">Content and events for the coding club</span></li>
+        <li class="row reveal"><span class="row-when">Aug 2026</span><span class="row-what">Team lead, <em>3rd Prize at InterpretX</em></span><span class="row-note">TechnoVIT 2026, with SilentSpeak AI</span></li>
+        <li class="row reveal"><span class="row-when">Community</span><span class="row-what">Founded a <em>1,000+ member</em> course-guidance group</span><span class="row-note">30+ seniors mentor my batch</span></li>
+        <li class="row reveal"><span class="row-when">Community</span><span class="row-what">Co-founded a <em>1,600+ member</em> study community</span><span class="row-note">Subject-wise help for my batch</span></li>
+      </ul>
+    </section>
+
+    <!-- WRITING -->
+    <section class="block" id="writing" aria-labelledby="writing-title">
+      <div class="block-head">
+        <span class="sec-num">(04)</span>
+        <h2 id="writing-title" class="big reveal">I also <em>write.</em></h2>
+      </div>
+      <a class="feature reveal" href="https://wingsofindia-blog.blogspot.com/" target="_blank" rel="noopener">
+        <img class="feature-logo" src="assets/woi-logo.svg" alt="Wings of India logo" width="160" height="160" loading="lazy">
+        <span class="feature-tag">Blog · new chapter every Sunday</span>
+        <span class="feature-title"><em>Wings of India</em></span>
+        <span class="feature-sub">India's Quest for Air Dominance: a weekly series on fighter jets, air power and the IAF, with every chapter fact-checked and sourced.</span>
+        <span class="feature-go">Read the series <span aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <span class="sec-num">(05)</span>
+      <h2 id="contact-title" class="huge reveal">Let's build<br><em>something.</em></h2>
+      <a class="mail reveal" href="mailto:aayushbhardwaj2506@gmail.com">aayushbhardwaj2506@gmail.com</a>
+      <ul class="socials reveal">
+        <li><a href="https://github.com/aayushbhardwaj2506" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/aayushbhardwaj2506" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://wingsofindia-blog.blogspot.com/" target="_blank" rel="noopener">Blog ↗</a></li>
+      </ul>
+      <p class="open reveal">Open to AI/ML and full-stack internships · Chennai, India</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year">2026</span> Aayush Bhardwaj</span>
+    <span>Designed and built by hand with three.js</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script type="module" src="js/app.js?v=46"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -80 160 160" width="160" height="160"><title>Wings of India</title><g color="#cfe3ff">
+<circle r="58" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<path d="M-70 0 A70 70 0 0 1 0 -70" fill="none" stroke="#FF9933" stroke-width="6"/>
+<path d="M0 -70 A70 70 0 0 1 70 0" fill="none" stroke="#F2F2F2" stroke-width="6"/>
+<path d="M70 0 A70 70 0 0 1 0 70" fill="none" stroke="#138808" stroke-width="6"/>
+<path d="M0 70 A70 70 0 0 1 -70 0" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 5"/>
+<path stroke="currentColor" stroke-opacity=".55" stroke-width="1.5" d="M35 -60.6 L32 -55.4 M60.6 -35 L55.4 -32 M60.6 35 L55.4 32 M35 60.6 L32 55.4 M-35 60.6 L-32 55.4 M-60.6 35 L-55.4 32 M-60.6 -35 L-55.4 -32 M-35 -60.6 L-32 -55.4"/>
+<path stroke="currentColor" stroke-width="2.5" d="M0 -62 L0 -52 M62 0 L52 0 M0 62 L0 52 M-62 0 L-52 0"/>
+<circle cx="-70" cy="0" r="4.5" fill="#FF9933"/><circle cx="0" cy="-70" r="4.5" fill="#F2F2F2"/><circle cx="70" cy="0" r="4.5" fill="#138808"/><circle cx="0" cy="70" r="4.5" fill="none" stroke="#138808" stroke-width="2"/>
+<g transform="rotate(-32) translate(0 2)"><path fill="#FF8A1F" d="M0 -38 L4 -26 L5 -12 L30 18 L30 22 L8 20 L6 27 L0 29 L-6 27 L-8 20 L-30 22 L-30 18 L-5 -12 L-4 -26 Z"/><ellipse cx="0" cy="-19" rx="2.2" ry="5" fill="#050b16"/></g>
+</g></svg>
